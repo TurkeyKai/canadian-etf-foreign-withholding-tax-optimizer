@@ -32,3 +32,7 @@ def main(argv: Sequence[str] | None = None) -> int:
     if args.report:
         render_fwt_report_html(comp, args.report)
     return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
